@@ -1,25 +1,6 @@
 {
- "weeks": [
-  {
-   "id": 1796349432323,
-   "u": 1796349444348,
-   "week": "2026-11-30",
-   "sym": "TEST-SYNC",
-   "notes": {
-    "state": "",
-    "actors": ""
-   },
-   "hyps": [
-    {
-     "text": "Eğer test ise senkron çalışır",
-     "p": 70,
-     "fals": "",
-     "until": "2026-12-05",
-     "node": "",
-     "outcome": 1
-    }
-   ]
-  }
- ],
- "deleted": []
+ "weeks": [],
+ "deleted": [
+  1796349432323
+ ]
 }
